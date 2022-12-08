@@ -1,8 +1,8 @@
 # Need Statement  
       
-            A  small scale food industry prepares bakery items such as cake, chocolate etc . increase in demand of various type of shape of cake, cookies 
-      by the clients. owner can easily prepare a different  shapes of cake, cookies etc demanded by his clients. owner wishes to for both manually making 
-      mould machine.
+A  small scale food industry prepares bakery items such as cake, chocolate etc . increase in demand of various type of shape of cake, cookies 
+by the clients. owner can easily prepare a different  shapes of cake, cookies etc demanded by his clients. owner wishes to for both manually making 
+mould machine.
    
   
   #  PROBLEM DEFINATION OF OBJECTIVES.
