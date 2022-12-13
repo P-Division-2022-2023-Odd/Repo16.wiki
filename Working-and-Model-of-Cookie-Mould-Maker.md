@@ -23,4 +23,4 @@
 * Cylinder strike length is constant
 * Need a separate compressor
 
-
+![](https://html.scribdassets.com/5cyy7g9pa84a38ce/images/7-0e30649a28.jpg)
