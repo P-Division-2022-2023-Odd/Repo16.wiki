@@ -1,1 +1,0 @@
-![](https://html.scribdassets.com/5cyy7g9pa84a38ce/images/7-0e30649a28.jpg)
