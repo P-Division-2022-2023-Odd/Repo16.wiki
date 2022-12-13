@@ -23,4 +23,4 @@
 * Cylinder strike length is constant
 * Need a separate compressor
 
-![](https://nevonprojects.com/wp-content/uploads/2019/05/Pneumatic-Paper-Cup-Making-Machine-Project-2.jpg)
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcsXyPttqyEi7KR1WGtRZw-UHv1dJkTm48YA&usqp=CAU)
