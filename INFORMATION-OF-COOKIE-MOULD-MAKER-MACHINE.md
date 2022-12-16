@@ -32,17 +32,17 @@
 
 
 
-**# ADVANTAGES:-**
+### **#  ADVANTAGES:-**
 
 
-## * The pneumatic is more efficient in technical field.
-## * Quick response is achieved.
-## * Simple in construction.
-## * Easy to maintain and repair.
-## * Cost of unit is less when compared to other machine.
-## * No fire hazard problem due to over loading.
-## * Comparatively the operation cost is less.
-## * Continuous operation is possible without stopping.
+## ## * The pneumatic is more efficient in technical field.
+## ## * Quick response is achieved.
+## ## * Simple in construction.
+## ## * Easy to maintain and repair.
+## ## * Cost of unit is less when compared to other machine.
+## ## * No fire hazard problem due to over loading.
+## ## * Comparatively the operation cost is less.
+## ## * Continuous operation is possible without stopping.
 
 
 # ![im3](https://user-images.githubusercontent.com/119429856/208094322-0a09ca04-bdbf-4a05-93ae-456f6a9b3ebc.png)
