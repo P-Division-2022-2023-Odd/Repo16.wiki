@@ -23,4 +23,4 @@
 * Cylinder strike length is constant
 * Need a separate compressor
 
-![](https://5.imimg.com/data5/SELLER/Default/2022/9/UY/UX/JV/17073036/paper-plate-manual-hand-press-machine-250x250.jpg)
+![](https://html.scribdassets.com/5cyy7g9pa84a38ce/images/7-0e30649a28.jpg)
