@@ -18,6 +18,11 @@ The procedure for assembling the machine are as follows
 * Mount the handle through the supporting plate 4 to the platern, and
 * Install the mount to supporting plate 3 and the platern
 
+# Equipment
+The equipment used are as follows: electric motor, other such as mainframe is cutintosizes using oxyacetylene gas welding, facing operation mould, barrel,injection plunger, and handle were faced using the lathe machine., drillingoperation, milling operation, and tappingoperation using drilling machine,milling machine and tapping machine respectively.Components such as thedrilling operation on the lathe machine were performed on thecomponents suchas the mould, barrel, tie bars, and the supporting plates. Milling operation wascarried out on the barrel, and the spur gear teeth. Tapping operation was alsocarried out on thetie bars.All the general finishing operation was carried out on the machine such asgrinding of all rough edges using a hand grinding machine. Cutting saw or framecutting were used for cutting the various metals into sizes and required shapes.Metals such as the supporting plates, platen, tie bars, barrel, injection plunger, andhopper were cut sizes using manual hacksaw
+
+
+
 # Operation procedure
 The operational principles of this machine are as follows: switch on the heater forone hour, and set the electric controllers to the desired temperature, and fill thehopper with materials (high-density polyethylene and master batch). Whenbeginning to inject the molten resins to the mould,make sure the mould is closeand there are two limit switches that determine the stroke of forward andbackward movement of the injection plunger [4]. That is, when the injectionplunger reaches the maximum forward stroke predetermined for the particularmould, a limit switch will be actuated and this will stop the electric motormovement. The same way goes to the backward stroke and this determined theamount of molten resins that goes into the mould. If the mould functions properly,the finished product will fall out of the mould on its own
 
