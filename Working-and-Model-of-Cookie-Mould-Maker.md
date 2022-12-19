@@ -24,3 +24,5 @@
 * Need a separate compressor
 
 ![](https://html.scribdassets.com/5cyy7g9pa84a38ce/images/7-0e30649a28.jpg)
+
+SOURCE : https://www.academia.edu/10379113/FABRICATION_OF_PNEUMATIC_PAPER_CUP_MAKING_MACHINE
