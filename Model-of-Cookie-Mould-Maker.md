@@ -1,3 +1,6 @@
+# Introduction
+   The pneumatic paper making press is used to different shape of cup in faster production rate. The principle of operation is same as the conventional simple press. The difference is only in type of drive and type of fixtures used. By using this machine the bearings can be inserted in various length of shat (up to 600mm}.
+
 # Materials selection
 Materials are selected based on designed and metallurgical properties of thematerials such asmachinability, formability, weldability that greatly influence theconstruction methods and other  joining methods. Other factors considered are costof the materials; and mechanical properties of the materials.
 
