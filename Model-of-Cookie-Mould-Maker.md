@@ -18,4 +18,10 @@ The procedure for assembling the machine are as follows
 * Mount the handle through the supporting plate 4 to the platern, and
 * Install the mount to supporting plate 3 and the platern
 
+# Operation procedure
+The operational principles of this machine are as follows: switch on the heater forone hour, and set the electric controllers to the desired temperature, and fill thehopper with materials (high-density polyethylene and master batch). Whenbeginning to inject the molten resins to the mould,make sure the mould is closeand there are two limit switches that determine the stroke of forward andbackward movement of the injection plunger [4]. That is, when the injectionplunger reaches the maximum forward stroke predetermined for the particularmould, a limit switch will be actuated and this will stop the electric motormovement. The same way goes to the backward stroke and this determined theamount of molten resins that goes into the mould. If the mould functions properly,the finished product will fall out of the mould on its own
+
+
+
+
 ![](https://html.scribdassets.com/702xlyrf0g2uz426/images/13-24ec1c70dd.jpg)
