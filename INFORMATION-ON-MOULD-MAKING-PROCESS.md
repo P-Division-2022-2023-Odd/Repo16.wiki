@@ -68,7 +68,7 @@ The cylinder is a double acting cylinder one, which means that the air  pressure
  
 ### SOURCE : https://youtu.be/gkUXk3lMKEg
 
-### SOURCE : https://youtu.be/7iA6dkaXYoo
+
 
 ![PJ-1](https://user-images.githubusercontent.com/119476946/206314115-71dde844-e686-406c-bb26-5c64b48cc41d.jpeg)
 
