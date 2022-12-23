@@ -19,4 +19,5 @@ In the first part the DC motor is connected to the piston rods and the piston ro
 Paper is inserted manually  on the mould. After Turning on the DC motor, the piston rods push the piston towards the mould and pulls the piston away from the mould, this  pattern continues after a hold for certain seconds and mould the paper into product. On the second part, the mould opens up and push the product back, where the conveyor belt takes the product out of the machine through pully mechanism.
 
 
+![WhatsApp Image 2022-12-23 at 6 48 33 PM](https://user-images.githubusercontent.com/119476946/209363883-7cbc973b-b8b2-456f-a8c6-710c6c3fec89.jpeg)
 
