@@ -6,6 +6,4 @@
 
 
 ## 4.3  justification table 
-
-![WhatsApp Image 2022-12-23 at 10 01 22 PM](https://user-images.githubusercontent.com/119476946/209368564-b8ad8f91-0b22-4ee5-9fb1-2c78fb96688a.jpeg)
-
+![justification table](https://user-images.githubusercontent.com/119425666/209468370-2dde7fc0-f38a-4c07-9ce1-4f7c2070ed96.jpg)
