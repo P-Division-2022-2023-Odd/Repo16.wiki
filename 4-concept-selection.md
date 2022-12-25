@@ -2,8 +2,10 @@
 ![WhatsApp Image 2022-12-21 at 09 40 44](https://user-images.githubusercontent.com/119425666/208819654-1939250d-d0e1-4292-9cdb-c021b992f95b.jpg)
 
 ## 4.2 pugh chart
-![WhatsApp Image 2022-12-23 at 9 51 18 PM (2)](https://user-images.githubusercontent.com/119476946/209368501-739d1ae9-5bb8-456b-acb3-7af0693f2ae5.jpeg)
+
+![PUGH CHART](https://user-images.githubusercontent.com/119425666/209472298-93f705db-147b-4420-90ed-2c3c386fa152.png)
 
 
 ## 4.3  justification table 
-![justification table](https://user-images.githubusercontent.com/119425666/209468370-2dde7fc0-f38a-4c07-9ce1-4f7c2070ed96.jpg)
+
+![JUSTIFICATION TABLE](https://user-images.githubusercontent.com/119425666/209472309-242b425c-fbf5-45b8-9b3c-9e0ed337e63a.png)
