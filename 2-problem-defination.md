@@ -30,8 +30,8 @@ SR. NO. | Questions | Answers | Objective | Function | Constraint |   |  
 <!--EndFragment-->
 </body>
 
-## 2.0 NEED STATEMENT
-A Small scale food industry prepares bakery iteams such as cakes,chocolate etc. 
+## 2.0 NEED  STATEMENT
+A small scale food industry prepares bakery iteams such as cakes, chocolate etc. 
  
 ##  2.1 IDENTIFYING OBJECTIVES 
 |SL.NO|OBJECTIVES|
@@ -48,7 +48,7 @@ Design a semi automatic machine of  mould  making machine which should be useful
 The machine should be cost effective and should be with in the budget.
 
 ##  2.2 Identifying constraints 
-|sl.no|constraints|
+|sl. no| constraints|
 |-----|-----------|
 |1| 5 mould per min|
 |2|work for 4 to 5 hr|
