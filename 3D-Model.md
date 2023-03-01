@@ -15,3 +15,11 @@ PUSHING HAND
 ![Screenshot_20230201_093750](https://user-images.githubusercontent.com/119445836/215944171-44e7e8a8-b3fb-4ed4-9e75-294d4e23c0a9.png)
 
 
+![Screenshot_20230301_083548](https://user-images.githubusercontent.com/119445836/222035332-745f3661-d07b-4fa7-9f17-3287095aab91.png)
+
+
+
+![Screenshot_20230301_083637](https://user-images.githubusercontent.com/119445836/222035346-5255029b-1d05-42ca-ab1f-16f705cf9d69.png)
+
+
+
